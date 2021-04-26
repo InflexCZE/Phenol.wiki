@@ -31,7 +31,7 @@ With preconfigured project on your disk, click "Project" button in the Phenol ed
 
 In the Class editor you should see number of Methods defined in this class in the top left list as well as list of declared class constructors right bellow. Finally there is list of class variables at the bottom left. Double click any of the methods to populate central section of the editor with logic nodes of the given method. This is the actual script that will be executed.<br>
 
-At this point you can hit Compile button to translate the visual script into C# code that can be executed by the game and navigate to `Compiled` sub-folder in your project, C# code should be there. Open it with any text editor, copy the entire file and paste (replace) it's content into Programmable block's field for program.
+At this point you can hit Compile button to translate the visual script into C# code that can be executed by the game. Finally create new SE world, add `ExampleMod` into the active mod list and load the world.
 
 ### Live link
 For easy deployment and debugging of in-game scripts as well as mod, please read Live link chapter here (TODO).
