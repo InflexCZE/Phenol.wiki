@@ -19,7 +19,7 @@ While it is possible to setup new scripting project from scratch, there are no r
 
 In the Class editor you should see number of Methods defined in this class in the top left list as well as list of declared class constructors right bellow. Finally there is list of class variables at the bottom left. Double click any of the methods to populate central section of the editor with logic nodes of the given method. This is the actual script that will be executed.<br>
 
-At this point you can hit Compile button to translate the visual script into C# code that can be executed by the game and navigate to `Compiled` sub-folder in your project, the generated C# code should be there. Open it with any text editor, copy the entire file and paste (replace) it's content into Programmable block's field for program.
+At this point you can hit Compile button to translate the visual script into C# code that can be executed by the game and navigate to `Compiled` sub-folder in your project, the generated C# code should be there. Open it with any text editor, copy the entire file and paste (replace) it's content into Programmable block's field for program. This process will get much simpler if you also setup Space Link, more on that later.
 > Example script expects target grid to have set of lights to animate. <br>
 You can use [Example blueprint](https://github.com/InflexCZE/Phenol/tree/master/Assets/ExampleGrid) so you don't have to build it yourself.
 
@@ -42,4 +42,4 @@ Your result should look like this <br>
 ![ExampleMod](Videos/ExampleMod.gif)
 
 ## Space Link
-For easy deployment and debugging of in-game scripts as well as mods, please read dedicated [[Space Link chapter|Space-Link]].
+You may have noticed in the videos above that the editor is automatically visualizing current state of the script execution. This is possible thanks to Space Link. For easy deployment and debugging of in-game scripts as well as mods, please read dedicated [[Space Link chapter|Space-Link]].
