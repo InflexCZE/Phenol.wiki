@@ -7,8 +7,6 @@ Simply download `PhenolEditor.zip` archive, extract it anywhere on your disk, lo
 Empty editor should open.
 ![EmptyEditor](Images/EmptyEditor.png)
 
-From here you can continue either with [My first script](#My-first-script) or [My first mod](#My-first-mod), based on you area of interest.
-
 > Note that Phenol requires Microsoft .NET Framework to run.<br>
 > It usually comes preinstalled with the MS Windows operating system and it is also required by Space Engineers so you should already have it installed.<br>
 > If not, you can download it from official source: https://dotnet.microsoft.com/download/dotnet-framework
@@ -21,7 +19,10 @@ While it is possible to setup new scripting project from scratch, there are no r
 
 In the Class editor you should see number of Methods defined in this class in the top left list as well as list of declared class constructors right bellow. Finally there is list of class variables at the bottom left. Double click any of the methods to populate central section of the editor with logic nodes of the given method. This is the actual script that will be executed.<br>
 
-At this point you can hit Compile button to translate the visual script into C# code that can be executed by the game and navigate to `Compiled` sub-folder in your project, C# code should be there. Open it with any text editor, copy the entire file and paste (replace) it's content into Programmable block's field for program.
+At this point you can hit Compile button to translate the visual script into C# code that can be executed by the game and navigate to `Compiled` sub-folder in your project, the generated C# code should be there. Open it with any text editor, copy the entire file and paste (replace) it's content into Programmable block's field for program.
+> Example script expects target grid to have set of lights to animate. You can use [Example blueprint](https://github.com/InflexCZE/Phenol/tree/master/Assets/ExampleGrid) so you don't have to build it yourself.
+
+
 
 ## My first mod
 Mods are more powerful compared to in-game scripts. Besides having access to all features of in-game script, mods can also break and/or make new game rules as well as perform admin and other tasks that require elevated privileges. While modding feature set in SE is still somewhat limited, especially in terms of access to the core engine and host system, access to gameplay is almost unlimited and can be altered extensively. <br>
