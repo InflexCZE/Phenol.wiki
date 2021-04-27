@@ -1,4 +1,4 @@
-Phenol is standalone visual scripting editor oriented specifically for Progammable Block scripts and Mods for [Space Engineers](spaceengineersgame.com) sandbox game. <br>
+Phenol is standalone visual scripting editor oriented specifically for Progammable Block scripts and Mods for [Space Engineers](https://www.spaceengineersgame.com/) sandbox game. <br>
 This guide will walk you though initial setup of the editor, scripting project and optionally setup of the game itself for easy deployment and debugging.
 
 # Get the Editor
