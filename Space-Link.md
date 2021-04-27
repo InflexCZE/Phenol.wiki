@@ -13,3 +13,4 @@ With Space Link installed, you can press Deploy button in Class editor whenever 
 Space Link also allows real time script and mod debugging.<br>
 First open Project Settings and select SpaceLink option from LifeLink dropdown menu and recompile/deploy the scrip. After that, press Attach button in the Class editor whenever there is a script code running in game to make the editor visualize current state of the script.
 > Note that Space Link debugging needs to be enabled in the Project settings before the script is deployed and/or compiled to inject it with debug annotations. This will introduce small performance penalty to the script so it is recommended to disabled debug injection for released scripts.
+![Debug](Videos/ExampleMod.gif)
