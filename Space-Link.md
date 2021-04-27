@@ -5,7 +5,7 @@ Latest build of Space Link can be obtained from [Releases](https://github.com/In
 
 ## Deploy In-game script
 With Space Link installed, you can press Deploy button in Class editor whenever game session (e.g. world) is loaded to automatically compile and inject script into Programmable block to speed up your development iterations.
-> Note that auto-deploy will inject first PB in the world the tool finds. This will be refined with proper GUI selection in later version.
+> Note that auto-deploy will inject first PB in the world the tool finds. This will be refined with proper GUI selection in later versions.
 
 ![Deploy](Videos/Deploy.gif)
 
