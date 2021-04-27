@@ -3,7 +3,9 @@ This guide will walk you though initial setup of the editor, scripting project a
 
 ## Get the Editor
 Prebuilt binaries of the latest Phenol editor can obtained from [Releases](https://github.com/InflexCZE/Phenol/releases/latest) page. <br>
-Simply download `PhenolEditor.zip` archive, extract it anywhere on your PC, locate `PhenolEditor.exe` and start it. Empty editor should open. <br>
+Simply download `PhenolEditor.zip` archive, extract it anywhere on your disk, locate `PhenolEditor.exe` and start it. Empty editor should open.
+![EmptyEditor](Images/EmptyEditor.png)
+
 From here you can continue either with [My first script](#My-first-script) or [My first mod](#My-first-mod), based on you area of interest.
 
 > Note that Phenol requires Microsoft .NET Framework to run.<br>
@@ -13,7 +15,7 @@ From here you can continue either with [My first script](#My-first-script) or [M
 ## My first script
 In-game scripts, also known as programmable block scripts, are logic scripts of limited size usually leveraged for simple automation or remote communication. These scripts can't break the rules of the game and can't perform any action that regular non-admin player could do in the game world.<br>
 
-While it is possible to setup new scripting project from scratch, there are no benefits in that so it's recommended to use pre-configured example script for easy start. To do that, extract `ExampleScript.zip` package available from [Releases](https://github.com/InflexCZE/Phenol/releases/latest) page anywhere on your disk, then locate `ExampleScript.netpp` and open it in any text editor. You should see plan text XML document with multiple references to SpaceEngineers. In case your SE installation location differs from the one used in the example project, simply fix the paths to match your configuration. Once done, save the file and close the text editor.<br>
+While it is possible to setup new scripting project from scratch, there are no real benefits in that so it's recommended to use pre-configured example script for easy start. To do that, extract `ExampleScript.zip` package available from [Releases](https://github.com/InflexCZE/Phenol/releases/latest) page anywhere on your disk, then locate `ExampleScript.netpp` and open it in any text editor. You should see plain text XML document with multiple references to Space Engineers files. In case your SE installation location differs from the one used in the example project, simply fix the paths to match your configuration. Once done, save the file and close the text editor.<br>
 
 With preconfigured project on your disk, click "Project" button in the Phenol editor, then "Open project" and finally point the editor to location of your project. The editor should load the project and present you with single script class `ExampleScript.Program` that is in the project. Click on the class name to open Class editor. <br>
 
