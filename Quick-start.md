@@ -3,7 +3,8 @@ This guide will walk you though initial setup of the editor, scripting project a
 
 ## Get the Editor
 Prebuilt binaries of the latest Phenol editor can obtained from [Releases](https://github.com/InflexCZE/Phenol/releases/latest) page. <br>
-Simply download `PhenolEditor.zip` archive, extract it anywhere on your disk, locate `PhenolEditor.exe` and start it. Empty editor should open.
+Simply download `PhenolEditor.zip` archive, extract it anywhere on your disk, locate `PhenolEditor.exe` and start it. <br>
+Empty editor should open.
 ![EmptyEditor](Images/EmptyEditor.png)
 
 From here you can continue either with [My first script](#My-first-script) or [My first mod](#My-first-mod), based on you area of interest.
