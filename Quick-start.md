@@ -23,7 +23,7 @@ At this point you can hit Compile button to translate the visual script into C# 
 > Example script expects target grid to have set of lights to animate. <br>
 You can use [Example blueprint](https://github.com/InflexCZE/Phenol/tree/master/Assets/ExampleGrid) so you don't have to build it yourself.
 
-Your result should look like this
+Your result should look like this <br>
 ![ExampleScript](Videos/ExampleScript.gif)
 
 ## My first mod
@@ -38,7 +38,7 @@ In the Class editor you should see number of Methods defined in this class in th
 
 At this point you can hit Compile button to translate the visual script into C# code that can be executed by the game. Finally create new SE world, add `ExampleMod` into the active mod list and load the world.
 
-Your result should look like this
+Your result should look like this <br>
 ![ExampleMod](Videos/ExampleMod.gif)
 
 ## Space Link
