@@ -20,9 +20,11 @@ While it is possible to setup new scripting project from scratch, there are no r
 In the Class editor you should see number of Methods defined in this class in the top left list as well as list of declared class constructors right bellow. Finally there is list of class variables at the bottom left. Double click any of the methods to populate central section of the editor with logic nodes of the given method. This is the actual script that will be executed.<br>
 
 At this point you can hit Compile button to translate the visual script into C# code that can be executed by the game and navigate to `Compiled` sub-folder in your project, the generated C# code should be there. Open it with any text editor, copy the entire file and paste (replace) it's content into Programmable block's field for program.
-> Example script expects target grid to have set of lights to animate. You can use [Example blueprint](https://github.com/InflexCZE/Phenol/tree/master/Assets/ExampleGrid) so you don't have to build it yourself.
+> Example script expects target grid to have set of lights to animate. <br>
+You can use [Example blueprint](https://github.com/InflexCZE/Phenol/tree/master/Assets/ExampleGrid) so you don't have to build it yourself.
 
-
+Your result should look like this
+![ExampleScript](Videos/ExampleScript.gif)
 
 ## My first mod
 Mods are more powerful compared to in-game scripts. Besides having access to all features of in-game script, mods can also break and/or make new game rules as well as perform admin and other tasks that require elevated privileges. While modding feature set in SE is still somewhat limited, especially in terms of access to the core engine and host system, access to gameplay is almost unlimited and can be altered extensively. <br>
@@ -35,6 +37,9 @@ With preconfigured project on your disk, click "Project" button in the Phenol ed
 In the Class editor you should see number of Methods defined in this class in the top left list as well as list of declared class constructors right bellow. Finally there is list of class variables at the bottom left. Double click any of the methods to populate central section of the editor with logic nodes of the given method. This is the actual script that will be executed.<br>
 
 At this point you can hit Compile button to translate the visual script into C# code that can be executed by the game. Finally create new SE world, add `ExampleMod` into the active mod list and load the world.
+
+Your result should look like this
+![ExampleMod](Videos/ExampleMod.gif)
 
 ## Space Link
 For easy deployment and debugging of in-game scripts as well as mods, please read dedicated [[Space Link chapter|Space-Link]].
