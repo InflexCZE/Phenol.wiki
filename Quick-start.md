@@ -33,5 +33,5 @@ In the Class editor you should see number of Methods defined in this class in th
 
 At this point you can hit Compile button to translate the visual script into C# code that can be executed by the game. Finally create new SE world, add `ExampleMod` into the active mod list and load the world.
 
-### Live link
+### Space Link
 For easy deployment and debugging of in-game scripts as well as mods, please read dedicated [Space Link chapter](github.com/InflexCZE/Phenol/wiki/Space-Link).
