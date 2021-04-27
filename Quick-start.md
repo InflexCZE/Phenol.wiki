@@ -4,7 +4,7 @@ This guide will walk you though initial setup of the editor, scripting project a
 # Get the Editor
 Prebuilt binaries of the latest Phenol editor can obtained from [Releases](github.com/InflexCZE/Phenol/releases) page. <br>
 Simply download `PhenolEditor.zip` archive, extract it anywhere on your PC, locate `PhenolEditor.exe` and start it. Empty editor should open. <br>
-From here you can continue either with [My first script](#My-first-script) or (My first mod)(#My-first-mod), based on you area of interest.
+From here you can continue either with [My first script](#My-first-script) or [My first mod](#My-first-mod), based on you area of interest.
 
 > Note that Phenol requires Microsoft .NET Framework to run.<br>
 > It usually comes preinstalled with the MS Windows operating system and it is also required by Space Engineers so you should already have it installed.<br>
@@ -34,4 +34,4 @@ In the Class editor you should see number of Methods defined in this class in th
 At this point you can hit Compile button to translate the visual script into C# code that can be executed by the game. Finally create new SE world, add `ExampleMod` into the active mod list and load the world.
 
 ### Live link
-For easy deployment and debugging of in-game scripts as well as mod, please read Live link chapter here (TODO).
+For easy deployment and debugging of in-game scripts as well as mods, please read dedicated [Space Link chapter](/SpaceLink).
