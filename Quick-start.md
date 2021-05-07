@@ -21,7 +21,7 @@ In the Class editor you should see number of Methods defined in this class in th
 
 At this point you can hit Compile button to translate the visual script into C# code that can be executed by the game and navigate to `Compiled` sub-folder in your project, the generated C# code should be there. Open it with any text editor, copy the entire file and paste (replace) it's content into Programmable block's field for program. This process will get much simpler if you also setup Space Link, more on that later.
 > Example script expects target grid to have set of lights to animate. <br>
-You can use [Example blueprint](https://github.com/InflexCZE/Phenol/tree/master/Assets/ExampleGrid) so you don't have to build it yourself.
+You can use [Example Grid](https://github.com/InflexCZE/Phenol/releases/latest) so you don't have to build it yourself.
 
 Your result should look like this <br>
 ![ExampleScript](Videos/ExampleScript.gif)
@@ -35,7 +35,7 @@ While it is possible to setup new mod project from scratch, again, there are no 
 
 Same as with the in-game script above, point Phenol editor to where you extracted the projects' `ExampleMod.netpp`, load it and open pre-defined `ExampleMod.SensorLogic` class. When you press Compile button this time editor will automatically translate the visual script into C# mod that can be executed by the game. Create new SE world, add `ExampleMod` into the active mod list and load the world.
 
-> Example mod makes all sensor blocks in the world set detected players' health based on value defined in sensors Custom Data field. You can build such sensor yourself or use [Example blueprint](https://github.com/InflexCZE/Phenol/tree/master/Assets/ExampleGrid).
+> Example mod makes all sensor blocks in the world set detected players' health based on value defined in sensors Custom Data field. You can build such sensor yourself or use [Example Grid](https://github.com/InflexCZE/Phenol/releases/latest).
 
 Your result should look like this <br>
 ![ExampleMod](Videos/ExampleMod.gif)
