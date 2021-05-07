@@ -35,8 +35,7 @@ While it is possible to setup new mod project from scratch, again, there are no 
 
 Same as with the in-game script above, point Phenol editor to where you extracted the projects' `ExampleMod.netpp`, load it and open pre-defined `ExampleMod.SensorLogic` class. When you press Compile button this time editor will automatically translate the visual script into C# mod that can be executed by the game. Create new SE world, add `ExampleMod` into the active mod list and load the world.
 
-> Example mod makes all sensor blocks in the world set detected players' health based on value defined in sensors Custom Data field. <br>
-You can build such sensor yourself or use [Example blueprint](https://github.com/InflexCZE/Phenol/tree/master/Assets/ExampleGrid).
+> Example mod makes all sensor blocks in the world set detected players' health based on value defined in sensors Custom Data field. You can build such sensor yourself or use [Example blueprint](https://github.com/InflexCZE/Phenol/tree/master/Assets/ExampleGrid).
 
 Your result should look like this <br>
 ![ExampleMod](Videos/ExampleMod.gif)
