@@ -4,7 +4,7 @@ Space Link is Space Engineers plugin that facilitates direct connection of Pheno
 Latest build of Space Link is available on [Releases](https://github.com/InflexCZE/Phenol/releases/latest) page. <br>
 First download `SpaceLink.zip` archive and extract it anywhere on your disk, then make the game load the plugin by adding
 <br>
-> -plugin PATH_TO_THE_PLUGIN/SpaceLink.dll
+`-plugin PATH_TO_THE_PLUGIN/SpaceLink.dll`
 <br>
 to the launch arguments of the game. In case you run the game from Steam, go to game <nobr>Properties -> General -> Launch Options</nobr> and paste the line into the designated textbox.
 
