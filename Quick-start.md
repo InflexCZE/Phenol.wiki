@@ -2,9 +2,9 @@ Phenol is standalone visual scripting editor oriented specifically for Progammab
 This guide will walk you through initial setup of the editor, scripting project and optionally setup of the game itself for easy deployment and debugging.
 
 ## Get the Editor
-Prebuilt binaries of the latest Phenol editor can obtained from [Releases](https://github.com/InflexCZE/Phenol/releases/latest) page. <br>
+Binaries of the latest Phenol editor are available on [Releases](https://github.com/InflexCZE/Phenol/releases/latest) page. <br>
 Simply download `PhenolEditor.zip` archive, extract it anywhere on your disk, locate `PhenolEditor.exe` and start it. <br>
-Empty editor should open.
+The editor should open.
 ![EmptyEditor](Images/EmptyEditor.png)
 
 > Note that Phenol requires Microsoft .NET Framework to run.<br>
