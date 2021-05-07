@@ -9,8 +9,9 @@ First download `SpaceLink.zip` archive and extract it anywhere on your disk, the
 to the launch arguments of the game. In case you run the game from Steam, go to game <nobr>Properties -> General -> Launch Options</nobr> and paste the line into the designated textbox.
 
 ## Deploy In-game script
-With Space Link installed, you can press Deploy button in Class editor whenever game session (e.g. world) is loaded to automatically compile and inject script into Programmable block to speed up your development iterations.
-> Note that auto-deploy will inject first PB in the world the tool finds. This will be refined with proper GUI selection in later versions.
+With Space Link installed start the game, load empty world, build and power up Programmable block. Once done, you can press Deploy button in the Class editor to automatically compile and inject your script into the Programmable block to speed up your development iterations.
+> Note that the editor will auto-inject first Programmable block it find in the world. <br> 
+> Should there be more than one, the editor will ask you to select one from a list.
 
 ![Deploy](Videos/Deploy.gif)
 
