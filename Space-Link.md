@@ -10,7 +10,7 @@ to the launch arguments of the game. In case you run the game from Steam, go to 
 
 ## Deploy In-game script
 With Space Link installed start the game, load empty world, build and power up Programmable block. Once done, you can press Deploy button in the Class editor to automatically compile and inject your script into the Programmable block to speed up your development iterations.
-> Note that the editor will auto-inject first Programmable block it find in the world. <br> 
+> Note that the editor will auto-inject first Programmable block it finds in the world. <br> 
 > Should there be more than one, the editor will ask you to select one from a list.
 
 ![Deploy](Videos/Deploy.gif)
