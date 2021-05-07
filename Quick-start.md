@@ -29,7 +29,7 @@ Your result should look like this <br>
 ## My first mod
 Mods are more powerful compared to in-game scripts. Besides having access to all features of an in-game script, mods can also break and/or make new game rules as well as perform admin and other tasks that require elevated privileges. While modding featureset in SE is still somewhat limited, especially in terms of access to the core engine and host system, access to gameplay layer is almost unlimited and can be altered extensively. <br>
 
-While it is possible to setup new mod project from scratch, again, there are no benefits to that so it's recommended to use pre-configured example mod for easy start. To do that, extract `ExampleMod.zip` package available from [Releases](https://github.com/InflexCZE/Phenol/releases/latest) page to `%appdata%\SpaceEngineers\Mods`.
+While it is possible to setup new mod project from scratch, again, there are no benefits to that so it's recommended to use pre-configured example mod for easy start. To do that, extract `ExampleMod.zip` package available from [Releases](https://github.com/InflexCZE/Phenol/releases/latest) page to `%appdata%\SpaceEngineers\Mods\ExampleMod`.
 > Technically you can extract the project anywhere on your disk for development purposes, but `%appdata%` is the only place where the game looks for local mods so this location is not negotiable should you want to load the mod into the game.
 
 
