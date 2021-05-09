@@ -12,7 +12,7 @@ The editor should open.
 > If not, you can download it from official source: https://dotnet.microsoft.com/download/dotnet-framework
 
 ## My first script
-In-game scripts, also known as programmable block scripts, are logic scripts of limited size usually leveraged for simple automation or remote communication. These scripts can't break the rules of the game and can't perform any action that regular non-admin player could do in the game world.<br>
+In-game scripts, also known as programmable block scripts, are logic scripts of limited size usually leveraged for simple in-game automation and/or remote communication. These scripts can't break the rules of the game and can't perform any action that regular non-admin player could do in the game world.<br>
 
 While it is possible to setup new scripting project from scratch, there are no real benefits to that so it's recommended to use pre-configured example script for easy start. To do that, extract `ExampleScript.zip` package available from [Releases](https://github.com/InflexCZE/Phenol/releases/latest) page anywhere on your disk. In the Phenol editor press "Project" button, then "Open project" and finally point the editor to location of your project. The editor should load the project and will attempt to locate your SE installation to load game references (It will prompt you if it can't be found at usual locations). After that it should present you with single script class `ExampleScript.Program` that is in the project. Click on the class name to open Class editor. <br>
 ![Class Editor](Images/ClassEditor.png)
